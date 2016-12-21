@@ -13,10 +13,6 @@ is useful for anybody who needs to quickly and easily set up serial communicatio
 
 Gtkterm is maintained and hosted here on github.com/zdavkeos/gtkterm
 
-### Anouncements
-Gtkterm 0.99.7 release candidate one is here! Check it out in the
-releases!  0.99.7 is hopefully the last major GTK+2.0 release.  
-
 ## Getting GtkTerm
 
 ### Recommended
@@ -71,17 +67,17 @@ floating around.  The most common of which is version 0.99.5.
 This version is still used by most Linux distributions.  While we are
 working with the various packagers, we are still getting a lot of bug reports for this old version.
 
-_So, if you have a bug or feature in mind, please check the latest version - there is a good chance the fix is already around or on its way._
+_So, if you have a bug or feature in mind, please check the latest version - there is a chance the fix is already around or on its way._
 
-### Fixes and New Features in !GtkTerm 0.99.7 and above
+### Fixes and New Features in GtkTerm 0.99.7 and above
  * Right-click context menu
  * Configuration window shows current configuration
  * Better logging functionality
 
-### Fixes and New Features in !GtkTerm 0.99.6 and above
+### Fixes and New Features in GtkTerm 0.99.6 and above
  * Arbitrary Baud Rates
  * Scroll Bar
- * Keyboard !Copy/Paste
+ * Keyboard Copy/Paste
  * Port information in title bar
  * Many bug fixes, including memory leaks and crashes on disconnect
 
